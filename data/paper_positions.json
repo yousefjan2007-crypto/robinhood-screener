@@ -104069,6 +104069,50 @@
    "tokens_remaining_raw": 0,
    "weth_px_usd_open": 2024.77
   },
+  "0x963aef7c1048c7f71d93043c35d494ef4095e6cb:10224": {
+   "alert_ts": 1795900474.973126,
+   "champion_at_open": "cfg_ladder_stop",
+   "close_reason": null,
+   "closed": false,
+   "closed_ts": null,
+   "cost_usd": 10.0,
+   "entry_px_usd": 1.9281602003966412e-23,
+   "event_seq": 10224,
+   "gas_usd": 0.07,
+   "impact_pct_open": -67.5025,
+   "opened_ts": 1795900474.973126,
+   "pending_exits": [],
+   "plan": {
+    "flow": null,
+    "ladder": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "max_hold_s": null,
+    "name": "cfg_ladder_stop",
+    "stop": 0.5,
+    "trail": null,
+    "trail_arm": null
+   },
+   "quote_source_open": "kyber",
+   "realized_usd": 0.0,
+   "symbol": "PEPMAS",
+   "tier": "A",
+   "token": "0x963aef7c1048c7f71d93043c35d494ef4095e6cb",
+   "tokens_raw": 518629105503935997673472,
+   "tokens_remaining_raw": 518629105503935997673472,
+   "weth_px_usd_open": 1645.096
+  },
   "0x9641c922acca06785f1ea145b7020dd9b86dca2b:6862": {
    "alert_ts": 1793738707.1465087,
    "champion_at_open": "cfg_ladder_stop",
@@ -125968,13 +126012,13 @@
   "0xc9ba30bba4524dd9b70b0d8b49496845eec349b2:10083": {
    "alert_ts": 1795725539.8973966,
    "champion_at_open": "cfg_ladder_stop",
-   "close_reason": null,
-   "closed": false,
-   "closed_ts": null,
+   "close_reason": "stop",
+   "closed": true,
+   "closed_ts": 1795900474.973126,
    "cost_usd": 10.0,
    "entry_px_usd": 1.1569671389417104e-24,
    "event_seq": 10083,
-   "gas_usd": 0.21000000000000002,
+   "gas_usd": 0.28,
    "impact_pct_open": 100.0,
    "opened_ts": 1795725539.8973966,
    "pending_exits": [],
@@ -126001,12 +126045,12 @@
     "trail_arm": null
    },
    "quote_source_open": "kyber",
-   "realized_usd": 0.7182552618245093,
+   "realized_usd": 1.2586652112621743,
    "symbol": "JIMMY",
    "tier": "A",
    "token": "0xc9ba30bba4524dd9b70b0d8b49496845eec349b2",
    "tokens_raw": 8643287837152489156640768,
-   "tokens_remaining_raw": 2160821959288122289160192,
+   "tokens_remaining_raw": 0,
    "weth_px_usd_open": 1702.17
   },
   "0xc9f412f082866aa2eabd0de6280da54c839c3013:8897": {
