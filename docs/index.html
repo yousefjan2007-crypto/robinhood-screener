@@ -48,19 +48,19 @@
   footer { color: #6e7681; font-size: 12px; margin: 26px 0 8px; line-height: 1.5; }
 </style></head><body>
 <h1>robinhood_screener <small style="color:#8b949e;font-size:13px;font-weight:400">Robinhood Chain · id 4663</small></h1>
-<div class="stamp">scanned 97 · enriched 89 · 21 passed gates · <span id="ago" data-ts="1796093738" data-stale="30">…</span></div>
-<div class="stamp">trigger keeper · run 104s · GMGN coverage 100% · auto-reloads every 5&nbsp;min</div>
+<div class="stamp">scanned 104 · enriched 91 · 21 passed gates · <span id="ago" data-ts="1796093978" data-stale="30">…</span></div>
+<div class="stamp">trigger keeper · run 75s · GMGN coverage 100% · auto-reloads every 5&nbsp;min</div>
 <div class="stamp">runs in the last 24 h: <b>362</b> (dispatch 0 / schedule 0 / other 362) · median run 76s · A alerts 29</div>
 <div class="stamp">entry band <b>band_volume_early</b> · exit plan <b>cfg_ladder_stop</b></div>
-<h2>Source health (this scan)</h2><div class="chips"><span class="chip ok" title="15 ok / 0 failed / 3 absent">kyber ok</span><span class="chip ok" title="21 ok / 0 failed / 0 absent">dexscreener ok</span><span class="chip ok" title="9 ok / 0 failed / 0 absent">geckoterminal ok</span><span class="chip ok" title="6 ok / 0 failed / 0 absent">robinx ok</span><span class="chip ok" title="7 ok / 0 failed / 0 absent">openapi.gmgn.ai ok</span><span class="chip ok" title="24 ok / 0 failed / 0 absent">blockscout ok</span><span class="chip ok" title="6 ok / 0 failed / 0 absent">rpc ok</span><span class="chip deg" title="1 ok / 21 failed / 1 absent, last HTTP 402">scanhood degraded</span></div>
+<h2>Source health (this scan)</h2><div class="chips"><span class="chip ok" title="14 ok / 0 failed / 2 absent">kyber ok</span><span class="chip ok" title="21 ok / 0 failed / 0 absent">dexscreener ok</span><span class="chip ok" title="5 ok / 0 failed / 0 absent">geckoterminal ok</span><span class="chip ok" title="1 ok / 0 failed / 0 absent">robinx ok</span><span class="chip ok" title="2 ok / 0 failed / 0 absent">openapi.gmgn.ai ok</span><span class="chip ok" title="5 ok / 0 failed / 0 absent">blockscout ok</span><span class="chip ok" title="7 ok / 0 failed / 0 absent">rpc ok</span><span class="chip dark" title="0 ok / 22 failed / 0 absent, last HTTP 402">scanhood DARK</span></div>
 <h2>A-tier (alerted · band_volume_early)</h2><div class="empty">No A-tier coins this scan. Most scans have none — that is the filter doing its job, not a malfunction.</div>
 <h2>B-tier survivors (ledgered as the control, never alerted)</h2>
     <div class="card ">
       <div class="row1"><span class="sym">BENI</span><span class="badge b" title="score below 70.0; holders below 1000 (or not exact); unknown: sell round-trip above 8%; unknown: LP status unknown">B</span>
         <span class="score">69<small>/100</small></span></div>
       <div class="row2">
-        <span>liq $36k</span><span>mcap $125k</span>
-        <span>vol24 $593k</span><span>age 3.6h</span>
+        <span>liq $36k</span><span>mcap $119k</span>
+        <span>vol24 $598k</span><span>age 3.7h</span>
       </div>
       <div class="row2">
         <span>holders 314 (blockscout)</span><span>top10 8%</span>
@@ -73,7 +73,7 @@
         <span class="score">51<small>/100</small></span></div>
       <div class="row2">
         <span>liq $114k</span><span>mcap $263k</span>
-        <span>vol24 $781k</span><span>age 8.7h</span>
+        <span>vol24 $781k</span><span>age 8.8h</span>
       </div>
       <div class="row2">
         <span>holders 46 (blockscout)</span><span>top10 22%</span>
@@ -82,24 +82,11 @@
       <div class="miss">short of band_volume_early: age above 30m (not early); hour-1 volume below $50,000; buys below 2x sells in hour 1</div><div class="miss">dark: scanhood</div><div class="bands">bands: ✓ band_dev_score_ge70, ctl_inverse_band · NA band_graduated_only, band_lp_burned_renounced</div><div class="links"><a href="https://dexscreener.com/robinhood/0xcf7fe74459e3bcce2d3a568d0ec84a04731041bb9a028ca602081b249a1d046a" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0x689a493c9390a177d557ba1d620e4887beff50c6" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0x689a493c9390a177d557ba1d620e4887beff50c6" target="_blank" rel="noopener">explorer</a></div>
     </div>
     <div class="card ">
-      <div class="row1"><span class="sym">RIKU</span><span class="badge b" title="score below 70.0; top10 above 20% (or not exact); holders below 1000 (or not exact); tx/holder/hr above 3 (bot churn)">B</span>
-        <span class="score">48<small>/100</small></span></div>
-      <div class="row2">
-        <span>liq $67k</span><span>mcap $258k</span>
-        <span>vol24 $745k</span><span>age 2.5h</span>
-      </div>
-      <div class="row2">
-        <span>holders 91 (blockscout)</span><span>top10 31%</span>
-        <span>LP burned unknown</span><span>round-trip ?</span>
-      </div>
-      <div class="miss">short of band_volume_early: age above 30m (not early); buys below 2x sells in hour 1</div><div class="miss">dark: rpc, scanhood</div><div class="bands">bands: ✓ band_dev_score_ge70, ctl_inverse_band, ctl_random_band · NA band_almost_bonded, band_graduated_only, band_lp_burned_renounced, band_new_creation</div><div class="links"><a href="https://dexscreener.com/robinhood/0x5a3b55fef323ae20bd587b81c1e3033a3843aefd" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0x3cacdaa348b071ed1aeced0c964f92803d1d1501" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0x3cacdaa348b071ed1aeced0c964f92803d1d1501" target="_blank" rel="noopener">explorer</a></div>
-    </div>
-    <div class="card ">
       <div class="row1"><span class="sym">MERX</span><span class="badge b" title="score below 70.0; top10 above 20% (or not exact); holders below 1000 (or not exact); liq below $25,000">B</span>
         <span class="score">47<small>/100</small></span></div>
       <div class="row2">
         <span>liq $16k</span><span>mcap $16k</span>
-        <span>vol24 $304k</span><span>age 10.5h</span>
+        <span>vol24 $304k</span><span>age 10.6h</span>
       </div>
       <div class="row2">
         <span>holders 38 (blockscout)</span><span>top10 31%</span>
@@ -121,6 +108,19 @@
       <div class="miss">short of band_volume_early: age above 30m (not early); hour-1 volume below $50,000; buys below 2x sells in hour 1</div><div class="miss">dark: scanhood</div><div class="bands">bands: ✓ ctl_inverse_band · NA band_dev_score_ge70, band_graduated_only, band_lp_burned_renounced</div><div class="links"><a href="https://dexscreener.com/robinhood/0x36f310e804a7aee428131a68714d2085c0a6d0dbe8981b034f75c5029c12df7f" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0x1461ff35865c291c9aa8d473640a17bb55066a44" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0x1461ff35865c291c9aa8d473640a17bb55066a44" target="_blank" rel="noopener">explorer</a></div>
     </div>
     <div class="card ">
+      <div class="row1"><span class="sym">BENI</span><span class="badge b" title="score below 70.0; top10 above 20% (or not exact); holders below 1000 (or not exact); age below 90m (the &lt;90m window is where rugs live)">B</span>
+        <span class="score">47<small>/100</small></span></div>
+      <div class="row2">
+        <span>liq $86k</span><span>mcap $158k</span>
+        <span>vol24 $459k</span><span>age 83m</span>
+      </div>
+      <div class="row2">
+        <span>holders 54 (blockscout)</span><span>top10 37%</span>
+        <span>LP burned unknown</span><span>round-trip 0.1%</span>
+      </div>
+      <div class="miss">short of band_volume_early: age above 30m (not early); buys below 2x sells in hour 1</div><div class="miss">dark: scanhood</div><div class="bands">bands: ✓ ctl_inverse_band · NA band_dev_score_ge70, band_graduated_only, band_lp_burned_renounced</div><div class="links"><a href="https://dexscreener.com/robinhood/0x0f6a10c46021af9408678f97c3ea7be4bda03574955e0be4179b526ca1703f14" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0x9e8034299ac090c243b146d406709237731e6786" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0x9e8034299ac090c243b146d406709237731e6786" target="_blank" rel="noopener">explorer</a></div>
+    </div>
+    <div class="card ">
       <div class="row1"><span class="sym">FOREVER</span><span class="badge b" title="score below 70.0; top10 above 20% (or not exact); holders below 1000 (or not exact); liq below $25,000">B</span>
         <span class="score">47<small>/100</small></span></div>
       <div class="row2">
@@ -138,13 +138,26 @@
         <span class="score">46<small>/100</small></span></div>
       <div class="row2">
         <span>liq $21k</span><span>mcap $21k</span>
-        <span>vol24 $35k</span><span>age 6.8h</span>
+        <span>vol24 $35k</span><span>age 6.9h</span>
       </div>
       <div class="row2">
         <span>holders 13 (blockscout)</span><span>top10 0%</span>
         <span>LP burned unknown</span><span>round-trip ?</span>
       </div>
       <div class="miss">short of band_volume_early: age above 30m (not early); hour-1 volume below $50,000; buys below 2x sells in hour 1</div><div class="miss">dark: rpc</div><div class="bands">bands: ✓ band_dev_score_ge70, ctl_inverse_band · NA band_almost_bonded, band_graduated_only, band_lp_burned_renounced, band_new_creation</div><div class="links"><a href="https://dexscreener.com/robinhood/0xabe1591820549775fe607411c2c8c3c9cb36e88b" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0xc1a007bb6c3213958ff9790a53f55d753ba20185" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0xc1a007bb6c3213958ff9790a53f55d753ba20185" target="_blank" rel="noopener">explorer</a></div>
+    </div>
+    <div class="card ">
+      <div class="row1"><span class="sym">RIKU</span><span class="badge b" title="score below 70.0; top10 above 20% (or not exact); holders below 1000 (or not exact); tx/holder/hr above 3 (bot churn)">B</span>
+        <span class="score">46<small>/100</small></span></div>
+      <div class="row2">
+        <span>liq $73k</span><span>mcap $296k</span>
+        <span>vol24 $793k</span><span>age 2.6h</span>
+      </div>
+      <div class="row2">
+        <span>holders 91 (blockscout)</span><span>top10 31%</span>
+        <span>LP burned unknown</span><span>round-trip ?</span>
+      </div>
+      <div class="miss">short of band_volume_early: age above 30m (not early); buys below 2x sells in hour 1</div><div class="miss">dark: rpc, scanhood</div><div class="bands">bands: ✓ band_dev_score_ge70, ctl_inverse_band, ctl_random_band · NA band_almost_bonded, band_graduated_only, band_lp_burned_renounced, band_new_creation</div><div class="links"><a href="https://dexscreener.com/robinhood/0x5a3b55fef323ae20bd587b81c1e3033a3843aefd" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0x3cacdaa348b071ed1aeced0c964f92803d1d1501" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0x3cacdaa348b071ed1aeced0c964f92803d1d1501" target="_blank" rel="noopener">explorer</a></div>
     </div>
     <div class="card ">
       <div class="row1"><span class="sym">xPerp</span><span class="badge b" title="score below 70.0; holders below 1000 (or not exact); creator has more than 1 prior launch(es); unknown: sell round-trip above 8%">B</span>
@@ -158,19 +171,6 @@
         <span>LP burned unknown</span><span>round-trip ?</span>
       </div>
       <div class="miss">short of band_volume_early: age above 30m (not early); hour-1 volume below $50,000; buys below 2x sells in hour 1</div><div class="bands">bands: ✓ ctl_inverse_band · NA band_almost_bonded, band_graduated_only, band_lp_burned_renounced, band_new_creation</div><div class="links"><a href="https://dexscreener.com/robinhood/0xecd5dc414e848a5d1efa84ee70f80eea01db3415aa6c8cfffa810054d4a42c68" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0xbed58142e9741af3a60d72442f2ea08b74240ff0" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0xbed58142e9741af3a60d72442f2ea08b74240ff0" target="_blank" rel="noopener">explorer</a></div>
-    </div>
-    <div class="card ">
-      <div class="row1"><span class="sym">BENI</span><span class="badge b" title="score below 70.0; top10 above 20% (or not exact); holders below 1000 (or not exact); age below 90m (the &lt;90m window is where rugs live)">B</span>
-        <span class="score">42<small>/100</small></span></div>
-      <div class="row2">
-        <span>liq $95k</span><span>mcap $185k</span>
-        <span>vol24 $444k</span><span>age 79m</span>
-      </div>
-      <div class="row2">
-        <span>holders 54 (blockscout)</span><span>top10 37%</span>
-        <span>LP burned unknown</span><span>round-trip 0.1%</span>
-      </div>
-      <div class="miss">short of band_volume_early: age above 30m (not early); buys below 2x sells in hour 1</div><div class="miss">dark: scanhood</div><div class="bands">bands: ✓ ctl_inverse_band · NA band_dev_score_ge70, band_graduated_only, band_lp_burned_renounced</div><div class="links"><a href="https://dexscreener.com/robinhood/0x0f6a10c46021af9408678f97c3ea7be4bda03574955e0be4179b526ca1703f14" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0x9e8034299ac090c243b146d406709237731e6786" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0x9e8034299ac090c243b146d406709237731e6786" target="_blank" rel="noopener">explorer</a></div>
     </div>
     <div class="card ">
       <div class="row1"><span class="sym">PALS</span><span class="badge b" title="score below 70.0; holders below 1000 (or not exact); unknown: sell round-trip above 8%; unknown: dev bought in the creation tx">B</span>
@@ -190,7 +190,7 @@
         <span class="score">35<small>/100</small></span></div>
       <div class="row2">
         <span>liq $39k</span><span>mcap $46k</span>
-        <span>vol24 $85k</span><span>age 14.2h</span>
+        <span>vol24 $85k</span><span>age 14.3h</span>
       </div>
       <div class="row2">
         <span>holders 58 (blockscout)</span><span>top10 32%</span>
@@ -203,7 +203,7 @@
         <span class="score">34<small>/100</small></span></div>
       <div class="row2">
         <span>liq $46k</span><span>mcap $59k</span>
-        <span>vol24 $83k</span><span>age 16.0h</span>
+        <span>vol24 $83k</span><span>age 16.1h</span>
       </div>
       <div class="row2">
         <span>holders 32 (blockscout)</span><span>top10 22%</span>
@@ -216,7 +216,7 @@
         <span class="score">32<small>/100</small></span></div>
       <div class="row2">
         <span>liq $47k</span><span>mcap $60k</span>
-        <span>vol24 $73k</span><span>age 1.6h</span>
+        <span>vol24 $73k</span><span>age 1.7h</span>
       </div>
       <div class="row2">
         <span>holders 49 (blockscout)</span><span>top10 26%</span>
@@ -228,8 +228,8 @@
       <div class="row1"><span class="sym">LTNS</span><span class="badge b" title="score below 70.0; top10 above 20% (or not exact); holders below 1000 (or not exact); liq below $25,000">B</span>
         <span class="score">32<small>/100</small></span></div>
       <div class="row2">
-        <span>liq $22k</span><span>mcap $84k</span>
-        <span>vol24 $83k</span><span>age 6.5h</span>
+        <span>liq $22k</span><span>mcap $82k</span>
+        <span>vol24 $83k</span><span>age 6.6h</span>
       </div>
       <div class="row2">
         <span>holders 199 (blockscout)</span><span>top10 21%</span>
@@ -242,7 +242,7 @@
         <span class="score">30<small>/100</small></span></div>
       <div class="row2">
         <span>liq $40k</span><span>mcap $82k</span>
-        <span>vol24 $119k</span><span>age 14.9h</span>
+        <span>vol24 $119k</span><span>age 15.0h</span>
       </div>
       <div class="row2">
         <span>holders 38 (blockscout)</span><span>top10 35%</span>
@@ -255,7 +255,7 @@
         <span class="score">28<small>/100</small></span></div>
       <div class="row2">
         <span>liq $33k</span><span>mcap $51k</span>
-        <span>vol24 $59k</span><span>age 23.7h</span>
+        <span>vol24 $59k</span><span>age 23.8h</span>
       </div>
       <div class="row2">
         <span>holders 69 (blockscout)</span><span>top10 27%</span>
@@ -268,7 +268,7 @@
         <span class="score">27<small>/100</small></span></div>
       <div class="row2">
         <span>liq $38k</span><span>mcap $44k</span>
-        <span>vol24 $36k</span><span>age 10.8h</span>
+        <span>vol24 $36k</span><span>age 10.9h</span>
       </div>
       <div class="row2">
         <span>holders 32 (blockscout)</span><span>top10 28%</span>
@@ -291,9 +291,9 @@
     </div>
     <div class="card ">
       <div class="row1"><span class="sym">LENGO</span><span class="badge b" title="score below 70.0; holders below 1000 (or not exact); liq below $25,000; unknown: sell round-trip above 8%">B</span>
-        <span class="score">26<small>/100</small></span></div>
+        <span class="score">24<small>/100</small></span></div>
       <div class="row2">
-        <span>liq $18k</span><span>mcap $56k</span>
+        <span>liq $18k</span><span>mcap $55k</span>
         <span>vol24 $49k</span><span>age 5.2d</span>
       </div>
       <div class="row2">
@@ -307,7 +307,7 @@
         <span class="score">22<small>/100</small></span></div>
       <div class="row2">
         <span>liq $43k</span><span>mcap $54k</span>
-        <span>vol24 $51k</span><span>age 16.6h</span>
+        <span>vol24 $51k</span><span>age 16.7h</span>
       </div>
       <div class="row2">
         <span>holders 66 (blockscout)</span><span>top10 ?</span>
@@ -328,8 +328,8 @@
       </div>
       <div class="miss">short of band_volume_early: age above 30m (not early); hour-1 volume below $50,000; buys below 2x sells in hour 1</div><div class="bands">bands: ✓ band_dev_score_ge70, ctl_inverse_band, ctl_random_band · NA band_almost_bonded, band_lp_burned_renounced, band_new_creation</div><div class="links"><a href="https://dexscreener.com/robinhood/0xf6525075ac4df767559224bcc9a9031e7198e4444d3e9b49ab0655c9e9605ea3" target="_blank" rel="noopener">dexscreener</a> · <a href="https://gmgn.ai/robinhood/token/0xb15cd4c4e42cdb25fc939815711ea7875f4aa844" target="_blank" rel="noopener">gmgn</a> · <a href="https://robinhoodchain.blockscout.com/token/0xb15cd4c4e42cdb25fc939815711ea7875f4aa844" target="_blank" rel="noopener">explorer</a></div>
     </div>
-<h2>Discovery by source</h2><table><tr><th>source</th><th>discovered</th><th>quota cut</th></tr><tr><td>logs</td><td>5</td><td>·</td></tr><tr><td>watchlist</td><td>21</td><td>·</td></tr><tr><td>rechecks</td><td>70</td><td>·</td></tr><tr><td>feeds</td><td>1</td><td>·</td></tr></table><p class="note">absent (no such pair/token): 8</p><p class="note">time budget cut: pass2_overflow 12, pass2_rescheduled 7</p><p class="note">pass-1 rejects by gate: liq_ok 24, infra_or_stock 8, vol_ok 7, top10_ok 5, owner_ok 5, sell_tax_ok 3, creator_ok 3, has_market 2</p>
-<h2>Honest scorecard (A vs B)</h2><table><tr><th>tier</th><th>n</th><th>1h</th><th>6h</th><th>24h</th><th>7d</th></tr><tr><td>A (alerted)</td><td>3560</td><td><b>48%</b> / +0%<br><small>n=3558 · dead 11%</small></td><td><b>37%</b> / -47%<br><small>n=3552 · dead 14%</small></td><td><b>30%</b> / -81%<br><small>n=3531 · dead 27%</small></td><td><b>1%</b> / -100%<br><small>n=3385 · dead 98%</small></td></tr><tr><td>B (silent control)</td><td>6641</td><td><b>47%</b> / +0%<br><small>n=6641 · dead 2%</small></td><td><b>38%</b> / +0%<br><small>n=6629 · dead 5%</small></td><td><b>30%</b> / -71%<br><small>n=6584 · dead 28%</small></td><td><b>3%</b> / -100%<br><small>n=6227 · dead 85%</small></td></tr></table><p class="note">cells = hit-rate / median return once a horizon matures; dead = return ≤ −99%. Promoted B rows stay in B (intention-to-treat).</p><p class="note">tier A: n=3560 across 80 alert-day(s) · open 175 · rugged-after-passing-gates 34%</p><p class="note">tier B: n=6641 across 81 alert-day(s) · promoted-B n=481 · open 414 · rugged-after-passing-gates 28%</p><p class="note">quote-integrity: 239 row(s) terminally SUSPECT (implied supply moved &gt;1.5x vs entry) — excluded above, not "still maturing".</p><p class="note"><b>If tier A doesn't clearly beat tier B, the A-band is not adding signal.</b> A losing scorecard is the screen doing its job — telling you not to scale.</p>
+<h2>Discovery by source</h2><table><tr><th>source</th><th>discovered</th><th>quota cut</th></tr><tr><td>logs</td><td>4</td><td>·</td></tr><tr><td>watchlist</td><td>21</td><td>·</td></tr><tr><td>rechecks</td><td>78</td><td>·</td></tr><tr><td>feeds</td><td>1</td><td>·</td></tr></table><p class="note">absent (no such pair/token): 12</p><p class="note">time budget cut: pass2_overflow 15, pass2_rescheduled 10</p><p class="note">pass-1 rejects by gate: liq_ok 23, infra_or_stock 8, vol_ok 6, top10_ok 6, owner_ok 5, sell_tax_ok 3, has_market 2, creator_ok 2</p>
+<h2>Honest scorecard (A vs B)</h2><table><tr><th>tier</th><th>n</th><th>1h</th><th>6h</th><th>24h</th><th>7d</th></tr><tr><td>A (alerted)</td><td>3560</td><td><b>48%</b> / +0%<br><small>n=3558 · dead 11%</small></td><td><b>37%</b> / -47%<br><small>n=3552 · dead 14%</small></td><td><b>30%</b> / -81%<br><small>n=3531 · dead 27%</small></td><td><b>1%</b> / -100%<br><small>n=3385 · dead 98%</small></td></tr><tr><td>B (silent control)</td><td>6641</td><td><b>47%</b> / +0%<br><small>n=6641 · dead 2%</small></td><td><b>38%</b> / +0%<br><small>n=6629 · dead 5%</small></td><td><b>30%</b> / -71%<br><small>n=6585 · dead 28%</small></td><td><b>3%</b> / -100%<br><small>n=6227 · dead 85%</small></td></tr></table><p class="note">cells = hit-rate / median return once a horizon matures; dead = return ≤ −99%. Promoted B rows stay in B (intention-to-treat).</p><p class="note">tier A: n=3560 across 80 alert-day(s) · open 175 · rugged-after-passing-gates 34%</p><p class="note">tier B: n=6641 across 81 alert-day(s) · promoted-B n=481 · open 414 · rugged-after-passing-gates 28%</p><p class="note">quote-integrity: 239 row(s) terminally SUSPECT (implied supply moved &gt;1.5x vs entry) — excluded above, not "still maturing".</p><p class="note"><b>If tier A doesn't clearly beat tier B, the A-band is not adding signal.</b> A losing scorecard is the screen doing its job — telling you not to scale.</p>
 <h2>Paper A-book (cloud, quotes only)</h2><table><tr><th>positions</th><td>245 open · 3216 closed</td></tr><tr><th>fills</th><td>3610 buys · 0 sells</td></tr><tr><th>cost (all)</th><td>$35k</td></tr><tr><th>realized (all)</th><td>$20k</td></tr><tr><th>closed P&L</th><td>-$13k on $32k (-39%)</td></tr><tr><th>mean entry impact</th><td>-35.47% (n=3435)</td></tr><tr><th>gas charged</th><td>$540</td></tr></table><p class="note">Paper fills at real aggregator quotes with slippage and L2 gas charged; realized includes only executed exits, open positions are NOT marked to market here.</p><p class="note"><b>Real automation is justified ONLY if this scorecard is repeatedly positive.</b></p>
 <h2>Live paper book (Mac, multi-policy)</h2><p class="stamp">as of 2026-11-29 · champion cfg_ladder_stop · 7029 positions across 77 day(s)</p><table><tr><th>policy</th><th>n</th><th>mean</th><th>day-clustered 2.5% LB</th></tr><tr><td>sell_15m</td><td>6890</td><td>-24%</td><td>-28%</td></tr><tr><td>sell_30m</td><td>6874</td><td>-27%</td><td>-31%</td></tr><tr><td>cfg_ladder_trail30_6h</td><td>6870</td><td>-33%</td><td>-36%</td></tr><tr><td>tp2_half_trail30</td><td>6842</td><td>-33%</td><td>-36%</td></tr><tr><td>sell_1h</td><td>6862</td><td>-33%</td><td>-38%</td></tr><tr><td>trail_30</td><td>6842</td><td>-34%</td><td>-39%</td></tr><tr><td>cfg_ladder_stop</td><td>6792</td><td>-48%</td><td>-51%</td></tr><tr><td>cfg_ladder</td><td>7029</td><td>-50%</td><td>-53%</td></tr><tr><td>sell_2h</td><td>6837</td><td>-48%</td><td>-54%</td></tr><tr><td>tp2_half_stop50_6h</td><td>6847</td><td>-51%</td><td>-54%</td></tr><tr><td>trail_50</td><td>6820</td><td>-55%</td><td>-59%</td></tr><tr><td>sell_3h</td><td>6809</td><td>-61%</td><td>-67%</td></tr><tr><td>stop_30</td><td>6801</td><td>-66%</td><td>-72%</td></tr><tr><td>stop_50</td><td>6792</td><td>-71%</td><td>-77%</td></tr><tr><td>sell_6h</td><td>6768</td><td>-71%</td><td>-78%</td></tr><tr><td>hold_to_end</td><td>7029</td><td>-76%</td><td>-83%</td></tr><tr class="ctl"><td>ctl_exit_immediately (control)</td><td>6956</td><td>-21%</td><td>-24%</td></tr><tr class="ctl"><td>ctl_random_exit (control)</td><td>6832</td><td>-53%</td><td>-58%</td></tr></table><p class="note">Weekly livebook digest (improve.py --summary-json, the Sunday workflow). Bounds are day-clustered bootstrap 2.5th percentiles; a bound from fewer than 12 clusters is not a bound. The paper gate is not a promotion. Not financial advice.</p><p class="note">The decision criterion is the day-clustered 2.5th-percentile lower bound, never the mean; a control that clears it means the apparatus is measuring itself.</p>
 <footer>Probabilistic screen, NOT a guarantee. A-tier = best SURVIVAL odds under every gate, not predicted ROI. On this chain the raw control went to zero 96% of the time at 7d. Alerts + paper only; nothing here touches keys or funds. Not financial advice. Ranked by survival-quality score, NOT predicted ROI.</footer>
