@@ -82230,7 +82230,7 @@
    "cost_usd": 10.0,
    "entry_px_usd": 7.581735105077823e-23,
    "event_seq": 10461,
-   "gas_usd": 0.07,
+   "gas_usd": 0.14,
    "impact_pct_open": 0.0391,
    "opened_ts": 1796119194.2969973,
    "pending_exits": [],
@@ -82257,12 +82257,12 @@
     "trail_arm": null
    },
    "quote_source_open": "kyber",
-   "realized_usd": 0.0,
+   "realized_usd": 18.73124562776342,
    "symbol": "HEDGE",
    "tier": "A",
    "token": "0x66718e331e8fede544eda3c28ccea216315358e2",
    "tokens_raw": 131895929644159667798016,
-   "tokens_remaining_raw": 131895929644159667798016,
+   "tokens_remaining_raw": 65947964822079833899008,
    "weth_px_usd_open": 1702.061
   },
   "0x66ab955ec4bb41d731574b132cbe7e4aca9b5a85:3811": {
@@ -99766,6 +99766,50 @@
    "tokens_raw": 72761385949867118952448,
    "tokens_remaining_raw": 0,
    "weth_px_usd_open": 2262.37
+  },
+  "0x88b3a70bd81410db09d07822bd3c7f60bf45715f:10462": {
+   "alert_ts": 1796120393.7771327,
+   "champion_at_open": "cfg_ladder_stop",
+   "close_reason": null,
+   "closed": false,
+   "closed_ts": null,
+   "cost_usd": 10.0,
+   "entry_px_usd": 1.0017162754057527e-22,
+   "event_seq": 10462,
+   "gas_usd": 0.07,
+   "impact_pct_open": 100.0,
+   "opened_ts": 1796120393.7771327,
+   "pending_exits": [],
+   "plan": {
+    "flow": null,
+    "ladder": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "max_hold_s": null,
+    "name": "cfg_ladder_stop",
+    "stop": 0.5,
+    "trail": null,
+    "trail_arm": null
+   },
+   "quote_source_open": "kyber",
+   "realized_usd": 0.0,
+   "symbol": "FI",
+   "tier": "A",
+   "token": "0x88b3a70bd81410db09d07822bd3c7f60bf45715f",
+   "tokens_raw": 99828666514871439851520,
+   "tokens_remaining_raw": 99828666514871439851520,
+   "weth_px_usd_open": 1706.88
   },
   "0x8903e113e608b6ff84492fcc0198db4bafe60a22:4886": {
    "alert_ts": 1792226088.6430295,
