@@ -10558,13 +10558,13 @@
   "0x0bc8e40512ed91e26c33c7a4c2fc1cee6e82831a:10496": {
    "alert_ts": 1796151422.2786522,
    "champion_at_open": "cfg_ladder_stop",
-   "close_reason": null,
-   "closed": false,
-   "closed_ts": null,
+   "close_reason": "stop",
+   "closed": true,
+   "closed_ts": 1796161503.1344872,
    "cost_usd": 10.0,
    "entry_px_usd": 1.18172376867876e-22,
    "event_seq": 10496,
-   "gas_usd": 0.07,
+   "gas_usd": 0.14,
    "impact_pct_open": -8.0786,
    "opened_ts": 1796151422.2786522,
    "pending_exits": [],
@@ -10591,12 +10591,12 @@
     "trail_arm": null
    },
    "quote_source_open": "kyber",
-   "realized_usd": 0.0,
+   "realized_usd": 3.49133437639328,
    "symbol": "CI",
    "tier": "A",
    "token": "0x0bc8e40512ed91e26c33c7a4c2fc1cee6e82831a",
    "tokens_raw": 84622144912771078160384,
-   "tokens_remaining_raw": 84622144912771078160384,
+   "tokens_remaining_raw": 0,
    "weth_px_usd_open": 1690.9
   },
   "0x0bdcc751df3bbe733f9e32e476d6bd0d9eb5c9d8:9505": {
@@ -109084,13 +109084,13 @@
   "0x9c94df924238ce461ad3a4e959d386f05aa5d8ce:10415": {
    "alert_ts": 1796067666.064126,
    "champion_at_open": "cfg_ladder_stop",
-   "close_reason": null,
-   "closed": false,
-   "closed_ts": null,
+   "close_reason": "stop",
+   "closed": true,
+   "closed_ts": 1796161503.1344872,
    "cost_usd": 10.0,
    "entry_px_usd": 1.0016339918011185e-22,
    "event_seq": 10415,
-   "gas_usd": 0.14,
+   "gas_usd": 0.21000000000000002,
    "impact_pct_open": 100.0,
    "opened_ts": 1796067666.064126,
    "pending_exits": [],
@@ -109117,12 +109117,12 @@
     "trail_arm": null
    },
    "quote_source_open": "kyber",
-   "realized_usd": -0.06975900726807385,
+   "realized_usd": -0.1376464700137276,
    "symbol": "Yumi",
    "tier": "A",
    "token": "0x9c94df924238ce461ad3a4e959d386f05aa5d8ce",
    "tokens_raw": 99836867377256208531456,
-   "tokens_remaining_raw": 74877650532942156398592,
+   "tokens_remaining_raw": 0,
    "weth_px_usd_open": 1621.95
   },
   "0x9cbc95d1d665e40db65d9e27b05f5b77c1c522e9:1978": {
@@ -114398,6 +114398,50 @@
    "tokens_raw": 117901584700100290019328,
    "tokens_remaining_raw": 0,
    "weth_px_usd_open": 2604.26
+  },
+  "0xa71015247b8f41eb537cf4510a564023c904b4fe:10499": {
+   "alert_ts": 1796161503.1344872,
+   "champion_at_open": "cfg_ladder_stop",
+   "close_reason": null,
+   "closed": false,
+   "closed_ts": null,
+   "cost_usd": 10.0,
+   "entry_px_usd": 9.680833310221965e-23,
+   "event_seq": 10499,
+   "gas_usd": 0.07,
+   "impact_pct_open": 7.466,
+   "opened_ts": 1796161503.1344872,
+   "pending_exits": [],
+   "plan": {
+    "flow": null,
+    "ladder": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "max_hold_s": null,
+    "name": "cfg_ladder_stop",
+    "stop": 0.5,
+    "trail": null,
+    "trail_arm": null
+   },
+   "quote_source_open": "kyber",
+   "realized_usd": 0.0,
+   "symbol": "CLAUDIA",
+   "tier": "A",
+   "token": "0xa71015247b8f41eb537cf4510a564023c904b4fe",
+   "tokens_raw": 103296892731755109285888,
+   "tokens_remaining_raw": 103296892731755109285888,
+   "weth_px_usd_open": 1678.081
   },
   "0xa7189f5e1abef4ec1e859bb4201dffb89c739ce2:1872": {
    "alert_ts": 1790116302.4231043,
