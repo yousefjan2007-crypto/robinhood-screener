@@ -119638,9 +119638,9 @@
   "0xb3c10b402bdf06fc4a5c37451d51620ed1012c23:10413": {
    "alert_ts": 1796066465.2763793,
    "champion_at_open": "cfg_ladder_stop",
-   "close_reason": null,
-   "closed": false,
-   "closed_ts": null,
+   "close_reason": "no_route",
+   "closed": true,
+   "closed_ts": 1796171470.7577481,
    "cost_usd": 10.0,
    "entry_px_usd": 1.5182279356493236e-22,
    "event_seq": 10413,
@@ -119676,7 +119676,7 @@
    "tier": "A",
    "token": "0xb3c10b402bdf06fc4a5c37451d51620ed1012c23",
    "tokens_raw": 65866262668412488515584,
-   "tokens_remaining_raw": 32933131334206244257792,
+   "tokens_remaining_raw": 0,
    "weth_px_usd_open": 1623.0022
   },
   "0xb3d901648c38856ec484152446e9153f3fd49abe:9228": {
@@ -124078,6 +124078,50 @@
    "tokens_raw": 34533906180258985410560,
    "tokens_remaining_raw": 34533906180258985410560,
    "weth_px_usd_open": 2684.26
+  },
+  "0xbf5dfc101f07c0fbf3c476c7c2e5d67b9a11891b:10506": {
+   "alert_ts": 1796171470.7577481,
+   "champion_at_open": "cfg_ladder_stop",
+   "close_reason": null,
+   "closed": false,
+   "closed_ts": null,
+   "cost_usd": 10.0,
+   "entry_px_usd": 2.1775068038151534e-22,
+   "event_seq": 10506,
+   "gas_usd": 0.07,
+   "impact_pct_open": -2.5315,
+   "opened_ts": 1796171470.7577481,
+   "pending_exits": [],
+   "plan": {
+    "flow": null,
+    "ladder": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "max_hold_s": null,
+    "name": "cfg_ladder_stop",
+    "stop": 0.5,
+    "trail": null,
+    "trail_arm": null
+   },
+   "quote_source_open": "kyber",
+   "realized_usd": 0.0,
+   "symbol": "Warren",
+   "tier": "A",
+   "token": "0xbf5dfc101f07c0fbf3c476c7c2e5d67b9a11891b",
+   "tokens_raw": 45924081534345876078592,
+   "tokens_remaining_raw": 45924081534345876078592,
+   "weth_px_usd_open": 1661.15
   },
   "0xbf7d8e0cad1cc5977bbfbbc6234f9b2e884fae5d:7009": {
    "alert_ts": 1793863205.1352525,
