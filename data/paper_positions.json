@@ -3828,13 +3828,13 @@
   "0x03e0ab5c41e50992e2347e27ac3f28ee86aa59bc:10467": {
    "alert_ts": 1796129994.2281818,
    "champion_at_open": "cfg_ladder_stop",
-   "close_reason": null,
-   "closed": false,
-   "closed_ts": null,
+   "close_reason": "stop",
+   "closed": true,
+   "closed_ts": 1796229873.2797732,
    "cost_usd": 10.0,
    "entry_px_usd": 6.622973416738055e-25,
    "event_seq": 10467,
-   "gas_usd": 0.07,
+   "gas_usd": 0.14,
    "impact_pct_open": -14.5483,
    "opened_ts": 1796129994.2281818,
    "pending_exits": [],
@@ -3861,12 +3861,12 @@
     "trail_arm": null
    },
    "quote_source_open": "kyber",
-   "realized_usd": 0.0,
+   "realized_usd": 0.003963380017096965,
    "symbol": "BENI",
    "tier": "A",
    "token": "0x03e0ab5c41e50992e2347e27ac3f28ee86aa59bc",
    "tokens_raw": 15098958384352381762535424,
-   "tokens_remaining_raw": 15098958384352381762535424,
+   "tokens_remaining_raw": 0,
    "weth_px_usd_open": 1713.83
   },
   "0x03e5a72bb6de7b9571694ebbc243b6ea5574ea29:6889": {
@@ -138012,6 +138012,50 @@
    "tokens_raw": 85226310240086427435008,
    "tokens_remaining_raw": 0,
    "weth_px_usd_open": 2470.48
+  },
+  "0xdd2e254fac6afe87fc51faa4691b8611c46bc1ca:10555": {
+   "alert_ts": 1796229873.2797732,
+   "champion_at_open": "cfg_ladder_stop",
+   "close_reason": null,
+   "closed": false,
+   "closed_ts": null,
+   "cost_usd": 10.0,
+   "entry_px_usd": 1.3810476729410779e-22,
+   "event_seq": 10555,
+   "gas_usd": 0.07,
+   "impact_pct_open": -1.6648,
+   "opened_ts": 1796229873.2797732,
+   "pending_exits": [],
+   "plan": {
+    "flow": null,
+    "ladder": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "max_hold_s": null,
+    "name": "cfg_ladder_stop",
+    "stop": 0.5,
+    "trail": null,
+    "trail_arm": null
+   },
+   "quote_source_open": "kyber",
+   "realized_usd": 0.0,
+   "symbol": "BUFFETT",
+   "tier": "A",
+   "token": "0xdd2e254fac6afe87fc51faa4691b8611c46bc1ca",
+   "tokens_raw": 72408796567492920082432,
+   "tokens_remaining_raw": 72408796567492920082432,
+   "weth_px_usd_open": 1669.95
   },
   "0xdd45e902cf5d8a79a6e84ac3259018227923cf95:5387": {
    "alert_ts": 1792503266.7836056,
