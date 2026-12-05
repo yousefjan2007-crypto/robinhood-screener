@@ -2130467,10 +2130467,10 @@
   "weth_px_usd_open": 1328.53,
   "quote_source_open": "kyber",
   "entry_impact_pct": 100.0,
-  "last_tick_ts": 1796493881.2839465,
-  "n_ticks": 211,
+  "last_tick_ts": 1796494121.4913378,
+  "n_ticks": 215,
   "done": false,
-  "last_honest_px": 5.709437595777973e-26,
+  "last_honest_px": 5.728941817407257e-26,
   "suspect_ticks": 0,
   "deferred_ticks": 0,
   "suspect": false,
@@ -2130752,10 +2130752,10 @@
   "weth_px_usd_open": 1303.18,
   "quote_source_open": "kyber",
   "entry_impact_pct": 0.0408,
-  "last_tick_ts": 1796493881.2839465,
-  "n_ticks": 183,
+  "last_tick_ts": 1796494121.4913378,
+  "n_ticks": 187,
   "done": false,
-  "last_honest_px": 2.615189037324128e-22,
+  "last_honest_px": 2.8409154577277545e-22,
   "suspect_ticks": 0,
   "deferred_ticks": 0,
   "suspect": false,
@@ -2131024,10 +2131024,10 @@
   "weth_px_usd_open": 1299.36,
   "quote_source_open": "kyber",
   "entry_impact_pct": 100.0,
-  "last_tick_ts": 1796493881.2839465,
-  "n_ticks": 147,
+  "last_tick_ts": 1796494121.4913378,
+  "n_ticks": 151,
   "done": false,
-  "last_honest_px": 5.377663824046523e-26,
+  "last_honest_px": 5.378289974155092e-26,
   "suspect_ticks": 0,
   "deferred_ticks": 0,
   "suspect": false,
@@ -2131309,10 +2131309,10 @@
   "weth_px_usd_open": 1290.67,
   "quote_source_open": "kyber",
   "entry_impact_pct": -0.0937,
-  "last_tick_ts": 1796493881.2839465,
-  "n_ticks": 103,
+  "last_tick_ts": 1796494121.4913378,
+  "n_ticks": 107,
   "done": false,
-  "last_honest_px": 2.0103982165439557e-21,
+  "last_honest_px": 1.887815387507814e-21,
   "suspect_ticks": 0,
   "deferred_ticks": 0,
   "suspect": false,
@@ -2131830,10 +2131830,10 @@
   "weth_px_usd_open": 1349.43,
   "quote_source_open": "kyber",
   "entry_impact_pct": -4.3189,
-  "last_tick_ts": 1796493881.2839465,
-  "n_ticks": 31,
+  "last_tick_ts": 1796494121.4913378,
+  "n_ticks": 35,
   "done": false,
-  "last_honest_px": 8.111427688363029e-23,
+  "last_honest_px": 5.33013402157203e-23,
   "suspect_ticks": 0,
   "deferred_ticks": 0,
   "suspect": false,
@@ -2132114,15 +2132114,15 @@
   "weth_px_usd_open": 1358.37,
   "quote_source_open": "kyber",
   "entry_impact_pct": -0.234,
-  "last_tick_ts": 1796493881.2839465,
-  "n_ticks": 7,
+  "last_tick_ts": 1796494121.4913378,
+  "n_ticks": 11,
   "done": false,
-  "last_honest_px": 8.364260396868493e-23,
+  "last_honest_px": 5.96542397535863e-23,
   "suspect_ticks": 0,
   "deferred_ticks": 0,
   "suspect": false,
   "unpriced": false,
-  "max_gap_s": 60.28373885154724,
+  "max_gap_s": 60.36020851135254,
   "policies": {
    "hold_to_end": {
     "remaining": 1.0,
@@ -2132272,14 +2132272,14 @@
     "gapped": false
    },
    "trail_30": {
-    "remaining": 1.0,
+    "remaining": 0.0,
     "peak_px": 8.364260396868493e-23,
     "rungs_left": [],
-    "realized_usd": 0.0,
-    "closed": false,
-    "closed_ts": null,
-    "close_reason": "",
-    "close_gap_s": null,
+    "realized_usd": 11.848696413240557,
+    "closed": true,
+    "closed_ts": 1796494061.7007797,
+    "close_reason": "trail",
+    "close_gap_s": 59.9,
     "gapped": false
    },
    "trail_50": {
@@ -2132294,7 +2132294,7 @@
     "gapped": false
    },
    "tp2_half_trail30": {
-    "remaining": 1.0,
+    "remaining": 0.0,
     "peak_px": 8.364260396868493e-23,
     "rungs_left": [
      [
@@ -2132302,11 +2132302,11 @@
       0.5
      ]
     ],
-    "realized_usd": 0.0,
-    "closed": false,
-    "closed_ts": null,
-    "close_reason": "",
-    "close_gap_s": null,
+    "realized_usd": 11.848696413240557,
+    "closed": true,
+    "closed_ts": 1796494061.7007797,
+    "close_reason": "trail",
+    "close_gap_s": 59.9,
     "gapped": false
    },
    "tp2_half_stop50_6h": {
@@ -2132326,8 +2132326,292 @@
     "gapped": false
    },
    "cfg_ladder_trail30_6h": {
+    "remaining": 0.0,
+    "peak_px": 8.364260396868493e-23,
+    "rungs_left": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "realized_usd": 11.848696413240557,
+    "closed": true,
+    "closed_ts": 1796494061.7007797,
+    "close_reason": "trail",
+    "close_gap_s": 59.9,
+    "gapped": false
+   },
+   "ctl_exit_immediately": {
+    "remaining": 0.0,
+    "peak_px": 4.8060225895253994e-23,
+    "rungs_left": [],
+    "realized_usd": 8.860601742010656,
+    "closed": true,
+    "closed_ts": 1796493522.053771,
+    "close_reason": "time_exit",
+    "close_gap_s": 60.2,
+    "gapped": false
+   },
+   "ctl_random_exit": {
     "remaining": 1.0,
     "peak_px": 8.364260396868493e-23,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   }
+  }
+ },
+ "0x437410aefbd02456980a1a9f8126592a2033d372:10758": {
+  "token": "0x437410aefbd02456980a1a9f8126592a2033d372",
+  "event_seq": 10758,
+  "event_kind": "first_sighting",
+  "prior_event_seq": null,
+  "symbol": "Pois",
+  "tier": "A",
+  "ledger_tier": "A",
+  "ledger_plan_name": "cfg_ladder_stop",
+  "fired_band": "",
+  "sidecar_true": [
+   "band_volume_early"
+  ],
+  "admitted_via": "unconditional",
+  "alert_ts": 1796493817.426403,
+  "entry_lag_s": 124.0,
+  "opened_ts": 1796493941.4192834,
+  "alert_seq": 7747,
+  "cost_usd": 9.994078939720383,
+  "tokens_raw": 7339548527125749200584704,
+  "entry_px": 1.3616748908715476e-24,
+  "decimals": 18,
+  "weth_px_usd_open": 1352.061,
+  "quote_source_open": "kyber",
+  "entry_impact_pct": 100.0,
+  "last_tick_ts": 1796494121.4913378,
+  "n_ticks": 3,
+  "done": false,
+  "last_honest_px": 1.34212923539717e-24,
+  "suspect_ticks": 0,
+  "deferred_ticks": 0,
+  "suspect": false,
+  "unpriced": false,
+  "max_gap_s": 60.36020851135254,
+  "policies": {
+   "hold_to_end": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "sell_15m": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "sell_30m": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "sell_1h": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "sell_2h": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "sell_3h": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "sell_6h": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "stop_30": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "stop_50": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "cfg_ladder": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "cfg_ladder_stop": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [
+     [
+      2.0,
+      0.5
+     ],
+     [
+      5.0,
+      0.25
+     ],
+     [
+      10.0,
+      0.15
+     ]
+    ],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "trail_30": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "trail_50": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "tp2_half_trail30": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [
+     [
+      2.0,
+      0.5
+     ]
+    ],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "tp2_half_stop50_6h": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
+    "rungs_left": [
+     [
+      2.0,
+      0.5
+     ]
+    ],
+    "realized_usd": 0.0,
+    "closed": false,
+    "closed_ts": null,
+    "close_reason": "",
+    "close_gap_s": null,
+    "gapped": false
+   },
+   "cfg_ladder_trail30_6h": {
+    "remaining": 1.0,
+    "peak_px": 1.3616748908715476e-24,
     "rungs_left": [
      [
       2.0,
@@ -2132351,18 +2132635,18 @@
    },
    "ctl_exit_immediately": {
     "remaining": 0.0,
-    "peak_px": 4.8060225895253994e-23,
+    "peak_px": 1.3616748908715476e-24,
     "rungs_left": [],
-    "realized_usd": 8.860601742010656,
+    "realized_usd": 9.850622652871706,
     "closed": true,
-    "closed_ts": 1796493522.053771,
+    "closed_ts": 1796494001.779492,
     "close_reason": "time_exit",
-    "close_gap_s": 60.2,
+    "close_gap_s": 60.4,
     "gapped": false
    },
    "ctl_random_exit": {
     "remaining": 1.0,
-    "peak_px": 8.364260396868493e-23,
+    "peak_px": 1.3616748908715476e-24,
     "rungs_left": [],
     "realized_usd": 0.0,
     "closed": false,
